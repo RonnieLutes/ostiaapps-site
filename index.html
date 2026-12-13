@@ -9,7 +9,7 @@
 <link rel="me" href="https://mastodon.social/@OstiaApps">
 <link rel="me" href="https://mastodon.social/@ostiaapps">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Marcellus&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#111827,#e8edf6);--soft:light-dark(#4b5563,#a9b4c6);--line:light-dark(#e5e7eb,#1f2a3d);--sea:#0f2f6e;--deep:#0a1f4a;--night:#151b27;--mint:#6fdcbf;--gold:#f2d27e;--blue:#3b82f6;--sky:#83b8ff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -19,7 +19,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
 h2{font-size:clamp(34px,5vw,52px)}
 h3{font-size:24px}
 p{margin:0}
@@ -29,7 +29,7 @@ p{margin:0}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font-family:"DM Serif Display",Georgia,serif;font-size:22px;text-decoration:none;margin-right:auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:Marcellus,Georgia,serif;font-size:22px;text-decoration:none;margin-right:auto}
 .brand svg{width:28px;height:28px}
 nav .links{display:flex;gap:4px;flex-wrap:wrap}
 nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;color:#d6e2ff;font-weight:500}
@@ -62,7 +62,7 @@ ul.feat li::before{content:"";width:12px;height:12px;border-radius:3px;margin-to
 ul.feat b{font-weight:600}
 .price{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
 .price div{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.price strong{display:block;font-size:26px;font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.price strong{display:block;font-size:26px;font-family:Marcellus,Georgia,serif;font-weight:400}
 .price span{color:var(--soft);font-size:14px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
 .btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--line)}
@@ -78,7 +78,7 @@ ul.feat b{font-weight:600}
 .island{position:absolute;top:24px;left:50%;translate:-50% 0;width:90px;height:24px;background:#000;border-radius:14px}
 .sbar{display:flex;justify-content:space-between;padding:14px 22px 6px;font-weight:600;font-size:12px}
 .f-top{padding:14px 18px 8px;display:flex;justify-content:space-between;align-items:baseline}
-.f-top b{font-size:20px;font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.f-top b{font-size:20px;font-family:Marcellus,Georgia,serif;font-weight:400}
 .f-top span{color:#93a0b8}
 .grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:0 12px}
 .grid7 i{font-style:normal;text-align:center;color:#7d8aa3;font-size:11px;padding-bottom:2px}
@@ -96,7 +96,7 @@ ul.feat b{font-weight:600}
 .agenda div{display:flex;justify-content:space-between;padding:8px 12px;border-radius:10px;background:#20293a}
 .agenda em{font-style:normal;color:#93a0b8}
 .i-top{padding:10px 18px 6px;display:flex;justify-content:space-between;align-items:center}
-.i-top b{font-size:22px;font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.i-top b{font-size:22px;font-family:Marcellus,Georgia,serif;font-weight:400}
 .i-top span{color:var(--gold);font-weight:600;font-size:12px}
 .list{flex:1;overflow:hidden}
 .item{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px;padding:11px 18px;border-bottom:1px solid #263047}
@@ -110,6 +110,7 @@ ul.feat b{font-weight:600}
 
 .screen.shot{padding:0;display:block;background:#1c1c1e}.screen.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .phone .island{z-index:2}
+.hero h1,.brand{font-family:Cinzel,Georgia,serif;font-weight:600}
 /* themes */
 .themes{background:var(--deep);color:#fff}
 .themes .lede{color:#c7d5f5;max-width:40em;margin:16px 0 36px;font-size:17px}
