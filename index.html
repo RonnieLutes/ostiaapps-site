@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ostia Apps</title>
-<meta name="claude:search" content="Website for Ostia Apps, an independent studio making Fasti, a shift planner, and Inlecta, an RSS reader, for iPhone, iPad and Mac. Visitors read what each app does, what it costs and which themes it has. It shows real screenshots of Fasti and Inlecta on iPhone, under an illustrated banner of an ancient Roman harbour at night, with a lighthouse built from rounded boxes and two ships carrying the app icons as sails, in deep sea blue with warm stone white and gold.">
+<meta name="claude:search" content="Website for Ostia Apps, an independent studio making Fasti, a shift planner, Inlecta, an RSS reader, and Audienda, a podcast app, for iPhone, iPad and Mac. Visitors read what each app does, what it costs and which themes it has. It shows real screenshots of the three apps on iPhone, under an illustrated banner of an ancient Roman harbour at night, with a lighthouse built from rounded boxes and two ships carrying the app icons as sails, in deep sea blue with warm stone white and gold.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -73,6 +73,7 @@ ul.feat b{font-weight:600}
 .note{font-size:13px;color:var(--soft);margin-top:12px}
 .fasti{--dot:var(--blue)}
 .inlecta{--dot:var(--mint);background:light-dark(#f3f6fb,#0e1729)}
+.audienda{--dot:var(--gold)}
 
 /* phones */
 .device{display:flex;justify-content:center}
@@ -117,10 +118,10 @@ ul.feat b{font-weight:600}
 /* themes */
 .themes{background:var(--deep);color:#fff}
 .themes .lede{color:#c7d5f5;max-width:40em;margin:16px 0 36px;font-size:17px}
-.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
 .t{background:#ffffff0f;border-radius:18px;padding:16px;display:grid;gap:12px}
 .t .pair{display:flex;gap:10px}
-.t img{width:calc(50% - 5px);aspect-ratio:1;border-radius:22%}
+.t .pair img{flex:1 1 0;max-width:calc((100% - 20px)/3);aspect-ratio:1;border-radius:22%}
 .t b{font-weight:600}
 
 /* about */
@@ -141,6 +142,12 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
  .hero .copy{padding-bottom:0}
  .app.flip .device{order:0}
 }
+@media (max-width:480px){
+ html{scroll-padding-top:128px}
+ nav .wrap{row-gap:4px}
+ nav .links{gap:0;margin-inline:-8px}
+ nav .links a{padding:10px 8px;font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -154,6 +161,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
   <div class="links">
    <a href="#fasti">Fasti</a>
    <a href="#inlecta">Inlecta</a>
+   <a href="#audienda">Audienda</a>
    <a href="#themes">Themes</a>
    <a href="#about">About</a>
   </div>
@@ -194,10 +202,11 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 </svg>
  <div class="band intro">
   <div class="wrap">
-   <p class="lede">Two carefully made apps for iPhone, iPad and Mac. Fasti keeps your work schedule on your calendar. Inlecta is a calm place to read the websites you follow.</p>
+   <p class="lede">Three carefully made apps for iPhone, iPad and Mac. Fasti keeps your work schedule on your calendar. Inlecta is a calm place to read the websites you follow. Audienda plays the podcasts you love.</p>
    <div class="apps">
     <a class="chip" href="#fasti"><img src="fasti.png" alt="">Fasti<small>Shift planner</small></a>
     <a class="chip" href="#inlecta"><img src="inlecta.png" alt="">Inlecta<small>RSS reader</small></a>
+    <a class="chip" href="#audienda"><img src="audienda.png" alt="">Audienda<small>Podcast app</small></a>
    </div>
   </div>
  </div>
@@ -260,10 +269,34 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
  </div>
 </section>
 
+<section class="band app audienda" id="audienda">
+ <div class="wrap">
+  <div class="device">
+   <div class="phone"><div class="island"></div>
+    <div class="screen shot"><img src="audienda-screen.png" alt="Audienda on iPhone, with demo podcasts: the episode that’s playing, five more in Up Next, and the player above a bar with the queue, Inbox, Library, Search and Settings"></div>
+   </div>
+  </div>
+  <div>
+   <div class="head"><img src="audienda.png" alt="Audienda app icon"><div><h2>Audienda</h2><span class="kicker">Podcast app · iPhone, iPad and Mac</span></div></div>
+   <p class="tag">Podcasts, told from bottom to top: what’s playing, what’s next, and every control within reach of your thumb.</p>
+   <ul class="feat">
+    <li><span><b>Inbox and Up Next.</b> New episodes arrive in the Inbox. Swipe one way to line it up, the other to clear it, and drag Up Next into the order you like.</span></li>
+    <li><span><b>Made for voices.</b> Trim Silence shortens the pauses, Voice Clarity brings speech forward, and Volume Boost lifts quiet podcasts.</span></li>
+    <li><span><b>Each podcast its own way.</b> Skip its intro and outro, and choose its speed and sound, where new episodes go, and whether it notifies you.</span></li>
+    <li><span><b>Read along and share.</b> Follow the transcript, from the podcast or made on your device, and share a clip of the part worth hearing.</span></li>
+    <li><span><b>Private by design.</b> No account, analytics or tracking. Your podcasts, queue and place sync through your own iCloud account.</span></li>
+    <li><span><b>Your look.</b> Twelve themes, app icons to match, and widgets for the Home Screen and Lock Screen.</span></li>
+   </ul>
+   <div class="row"><a class="btn ghost" href="audienda/privacy/">Privacy policy</a></div>
+   <p class="note">Audienda is in private beta on TestFlight.</p>
+  </div>
+ </div>
+</section>
+
 <section class="band themes" id="themes">
  <div class="wrap">
-  <h2>One set of themes, two apps</h2>
-  <p class="lede">Fasti and Inlecta share their themes, so the apps on your Home Screen can match. Each theme brings its own colours, light or dark, and its own app icon.</p>
+  <h2>One set of themes, three apps</h2>
+  <p class="lede">Fasti, Inlecta and Audienda share their themes, so the apps on your Home Screen can match. Each theme brings its own colours, light or dark, and its own app icon.</p>
   <div class="tgrid" id="tgrid"></div>
  </div>
 </section>
@@ -274,7 +307,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
    <h2>Why Ostia</h2>
   </div>
   <div>
-   <p>Ostia was ancient Rome’s harbour, the way into the city. Its name comes from the Latin <i>ostium</i>, meaning “entrance”. Both apps take Latin names too: the <i>fasti</i> were Rome’s calendars, and Inlecta is for what’s still unread.</p>
+   <p>Ostia was ancient Rome’s harbour, the way into the city. Its name comes from the Latin <i>ostium</i>, meaning “entrance”. The apps take Latin names too: the <i>fasti</i> were Rome’s calendars, Inlecta is for what’s still unread, and <i>audienda</i> are things to be heard.</p>
    <p>Ostia Apps is one developer making a few useful things well, for people who care how their tools look and feel.</p>
    <dl class="facts" style="margin-top:28px">
     <div><dt>Made in</dt><dd>Las Vegas</dd></div>
@@ -288,7 +321,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 <footer class="band" style="padding-block:28px">
  <div class="wrap">
   <span>© 2026 Ostia Apps · Designed by Ronnie in Las Vegas</span>
-  <span class="row"><a href="#fasti">Fasti</a><a href="#inlecta">Inlecta</a><a href="#about">About</a><a href="fasti/privacy/">Fasti privacy</a><a href="inlecta/privacy/">Inlecta privacy</a><a href="mailto:support@ostiaapps.com">support@ostiaapps.com</a><a rel="me" href="https://mastodon.social/@OstiaApps">Mastodon</a></span>
+  <span class="row"><a href="#fasti">Fasti</a><a href="#inlecta">Inlecta</a><a href="#audienda">Audienda</a><a href="#about">About</a><a href="fasti/privacy/">Fasti privacy</a><a href="inlecta/privacy/">Inlecta privacy</a><a href="audienda/privacy/">Audienda privacy</a><a href="mailto:support@ostiaapps.com">support@ostiaapps.com</a><a rel="me" href="https://mastodon.social/@OstiaApps">Mastodon</a></span>
  </div>
 </footer>
 
@@ -296,7 +329,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 {
  const themes=['Candyfloss','Lighthaus','Cinnabar Grotto','Wax Seal'];
  const file=n=>n.toLowerCase().replace(/ /g,'');
- document.getElementById('tgrid').innerHTML=themes.map(n=>`<div class="t"><div class="pair"><img src="fasti-${file(n)}.png" alt="Fasti icon in ${n}"><img src="inlecta-${file(n)}.png" alt="Inlecta icon in ${n}"></div><b>${n}</b></div>`).join('')+
+ document.getElementById('tgrid').innerHTML=themes.map(n=>`<div class="t"><div class="pair"><img src="fasti-${file(n)}.png" alt="Fasti icon in ${n}"><img src="inlecta-${file(n)}.png" alt="Inlecta icon in ${n}"><img src="audienda-${file(n)}.png" alt="Audienda icon in ${n}"></div><b>${n}</b></div>`).join('')+
   `<div class="t"><div class="pair"><img src="fasti-sixcolors.png" alt="Fasti icon in Six Colors"><img src="inlecta-retro.png" alt="Inlecta icon in Retro"></div><b>Six Colors and Retro</b></div>`;
 }
 </script>
