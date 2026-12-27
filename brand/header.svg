@@ -26,5 +26,11 @@
  <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
  <rect x="26" y="-106" width="88" height="88" rx="20" fill="#f2f1e7"/><rect x="57.0" y="-82.8" width="25.9" height="4.9" rx="2.4" fill="#9393a0"/><rect x="52.4" y="-72.0" width="35.2" height="4.9" rx="2.4" fill="#51516e"/><rect x="47.8" y="-61.3" width="44.5" height="4.9" rx="2.4" fill="#050535"/><rect x="42.4" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#f72b25"/><rect x="56.6" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#006b8e"/><rect x="70.7" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#050535"/><rect x="84.9" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#006b8e"/>
 </g>
+<g transform="translate(440,431) scale(0.87)">
+ <path d="M-14 4 H154 L134 24 H6Z" fill="#0b1d47" stroke="#0b1d47" stroke-width="16" stroke-linejoin="round"/>
+ <rect x="-24" y="-5" width="188" height="10" rx="5" fill="#2a4f9c"/>
+ <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
+ <rect x="26" y="-106" width="88" height="88" rx="20" fill="#f2f1e7"/><rect x="43.6" y="-71.6" width="7.1" height="19.2" rx="1.6" fill="#f72b25"/><rect x="55.0" y="-81.1" width="7.1" height="38.1" rx="1.6" fill="#006b8e"/><rect x="66.4" y="-88.5" width="7.2" height="52.9" rx="1.6" fill="#006b8e"/><rect x="77.8" y="-77.4" width="7.1" height="30.7" rx="1.6" fill="#006b8e"/><rect x="89.3" y="-70.0" width="7.1" height="15.9" rx="1.6" fill="#050535"/>
+</g>
 <text x="600" y="168" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="600" font-size="78" letter-spacing="3" fill="#eeede7">OSTIA APPS</text>
 </svg>
