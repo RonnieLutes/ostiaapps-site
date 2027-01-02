@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ostia Apps</title>
-<meta name="claude:search" content="Website for Ostia Apps, an independent studio making Fasti, a shift planner, Inlecta, an RSS reader, and Audienda, a podcast app, for iPhone, iPad and Mac. Visitors read what each app does, what it costs and which themes it has. It shows real screenshots of the three apps on iPhone, under an illustrated banner of an ancient Roman harbour at night, with a lighthouse built from rounded boxes and three ships carrying the app icons as sails, in deep sea blue with warm stone white and gold.">
+<meta name="claude:search" content="Website for Ostia Apps, an independent studio making Fasti, a shift planner, Inlecta, an RSS reader, Audienda, a podcast app, and Rotulus, a document scanner, for iPhone and iPad, all but Rotulus also for Mac. Visitors read what each app does, what it costs and which themes it has. It shows real screenshots of the four apps on iPhone, under an illustrated banner of an ancient Roman harbour at night, with a lighthouse built from rounded boxes and four ships carrying the app icons as sails, in deep sea blue with warm stone white and gold.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -74,6 +74,7 @@ ul.feat b{font-weight:600}
 .fasti{--dot:var(--blue)}
 .inlecta{--dot:var(--mint);background:light-dark(#f3f6fb,#0e1729)}
 .audienda{--dot:var(--gold)}
+.rotulus{--dot:var(--sky);background:light-dark(#f3f6fb,#0e1729)}
 
 /* phones */
 .device{display:flex;justify-content:center}
@@ -118,10 +119,10 @@ ul.feat b{font-weight:600}
 /* themes */
 .themes{background:var(--deep);color:#fff}
 .themes .lede{color:#c7d5f5;max-width:40em;margin:16px 0 36px;font-size:17px}
-.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
 .t{background:#ffffff0f;border-radius:18px;padding:16px;display:grid;gap:12px}
 .t .pair{display:flex;gap:10px}
-.t .pair img{flex:1 1 0;max-width:calc((100% - 20px)/3);aspect-ratio:1;border-radius:22%}
+.t .pair img{flex:1 1 0;max-width:calc((100% - 30px)/4);aspect-ratio:1;border-radius:22%}
 .t b{font-weight:600}
 
 /* about */
@@ -145,8 +146,8 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 @media (max-width:480px){
  html{scroll-padding-top:128px}
  nav .wrap{row-gap:4px}
- nav .links{gap:0;margin-inline:-8px}
- nav .links a{padding:10px 8px;font-size:15px}
+ nav .links{gap:0;margin-inline:-4px}
+ nav .links a{padding:11px 4px;font-size:14px}
 }
 </style>
 </head>
@@ -162,6 +163,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
    <a href="#fasti">Fasti</a>
    <a href="#inlecta">Inlecta</a>
    <a href="#audienda">Audienda</a>
+   <a href="#rotulus">Rotulus</a>
    <a href="#themes">Themes</a>
    <a href="#about">About</a>
   </div>
@@ -170,7 +172,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 
 <header class="hero" id="top">
  <h1 class="vh">Ostia Apps</h1>
- <svg class="banner" viewBox="0 0 1500 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ostia Apps: an ancient Roman harbour at night, with a lighthouse built from rounded stone boxes, an arched aqueduct, and three ships whose sails are the Audienda, Fasti and Inlecta app icons">
+ <svg class="banner" viewBox="0 0 1500 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ostia Apps: an ancient Roman harbour at night, with a lighthouse built from rounded stone boxes, an arched aqueduct, and four ships whose sails are the Audienda, Rotulus, Fasti and Inlecta app icons">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071634"/><stop offset="1" stop-color="#0f2f6e"/></linearGradient>
 <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c4aa8"/><stop offset="1" stop-color="#0a2a66"/></linearGradient>
@@ -186,7 +188,7 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 <g id="tower"><circle cx="1280" cy="201.0" r="130" fill="url(#glow)"/><rect x="1219.0" y="320.0" width="122" height="50" rx="11.0" fill="#eeede7"/><rect x="1232.5" y="269.0" width="95" height="45" rx="9.9" fill="#eeede7"/><rect x="1245.5" y="223.0" width="69" height="40" rx="8.8" fill="#eeede7"/><path d="M1269.0 370.0 V351.0 A11.0 11.0 0 0 1 1291.0 351.0 V370.0Z" fill="#0a2a66"/><rect x="1273.2" y="281.6" width="13.5" height="19.8" rx="6.8" fill="#0a2a66"/><rect x="1274.4" y="234.6" width="11.2" height="16.8" rx="5.6" fill="#0a2a66"/><rect x="1255.0" y="185.0" width="50" height="32" rx="7.7" fill="#f2d27e"/><path d="M1247.0 180.5 L1280 156.5 L1313.0 180.5Z" fill="#eeede7" stroke="#eeede7" stroke-width="6.4" stroke-linejoin="round" transform="translate(0,-4.7)"/></g>
 <g fill="#f2d27e" opacity=".55"><rect x="1256" y="400" width="48" height="5" rx="2.5"/><rect x="1244" y="418" width="72" height="5" rx="2.5"/><rect x="1232" y="438" width="96" height="5" rx="2.5"/><rect x="1250" y="460" width="60" height="5" rx="2.5"/></g>
 <g fill="#83b8ff" opacity=".35"><rect x="420" y="430" width="160" height="5" rx="2.5"/><rect x="700" y="456" width="200" height="5" rx="2.5"/></g>
-<g transform="translate(710,406) scale(1)">
+<g transform="translate(764,406) scale(1)">
  <path d="M-14 4 H154 L134 24 H6Z" fill="#0b1d47" stroke="#0b1d47" stroke-width="16" stroke-linejoin="round"/>
  <rect x="-24" y="-5" width="188" height="10" rx="5" fill="#2a4f9c"/>
  <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
@@ -198,21 +200,28 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
  <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
  <rect x="26" y="-106" width="88" height="88" rx="20" fill="#f2f1e7"/><rect x="57.0" y="-82.8" width="25.9" height="4.9" rx="2.4" fill="#9393a0"/><rect x="52.4" y="-72.0" width="35.2" height="4.9" rx="2.4" fill="#51516e"/><rect x="47.8" y="-61.3" width="44.5" height="4.9" rx="2.4" fill="#050535"/><rect x="42.4" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#f72b25"/><rect x="56.6" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#006b8e"/><rect x="70.7" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#050535"/><rect x="84.9" y="-48.3" width="12.7" height="7.8" rx="2.4" fill="#006b8e"/>
 </g>
-<g transform="translate(214,428) scale(0.9)">
+<g transform="translate(120,428) scale(0.9)">
  <path d="M-14 4 H154 L134 24 H6Z" fill="#0b1d47" stroke="#0b1d47" stroke-width="16" stroke-linejoin="round"/>
  <rect x="-24" y="-5" width="188" height="10" rx="5" fill="#2a4f9c"/>
  <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
  <rect x="26" y="-106" width="88" height="88" rx="20" fill="#f2f1e7"/><rect x="43.6" y="-71.6" width="7.1" height="19.2" rx="1.6" fill="#f72b25"/><rect x="55.0" y="-81.1" width="7.1" height="38.1" rx="1.6" fill="#006b8e"/><rect x="66.4" y="-88.5" width="7.2" height="52.9" rx="1.6" fill="#006b8e"/><rect x="77.8" y="-77.4" width="7.1" height="30.7" rx="1.6" fill="#006b8e"/><rect x="89.3" y="-70.0" width="7.1" height="15.9" rx="1.6" fill="#050535"/>
 </g>
+<g transform="translate(398,436) scale(0.85)">
+ <path d="M-14 4 H154 L134 24 H6Z" fill="#0b1d47" stroke="#0b1d47" stroke-width="16" stroke-linejoin="round"/>
+ <rect x="-24" y="-5" width="188" height="10" rx="5" fill="#2a4f9c"/>
+ <rect x="67" y="-118" width="6" height="116" rx="3" fill="#0b1d47"/>
+ <rect x="26" y="-106" width="88" height="88" rx="20" fill="#f2f1e7"/><path d="M39.8 -78.5 V-89.4 Q39.8 -92.2 42.6 -92.2 H53.5 M100.2 -78.5 V-89.4 Q100.2 -92.2 97.4 -92.2 H86.5 M39.8 -45.5 V-34.6 Q39.8 -31.8 42.6 -31.8 H53.5 M100.2 -45.5 V-34.6 Q100.2 -31.8 97.4 -31.8 H86.5" fill="none" stroke="#006b8e" stroke-width="2"/><rect x="48.5" y="-84.9" width="43.0" height="6.9" rx="1.7" fill="#050535"/><rect x="48.5" y="-46.0" width="43.0" height="6.9" rx="1.7" fill="#050535"/><rect x="51.5" y="-76.6" width="37.0" height="29.2" rx="2.8" fill="#d6d5d0"/><rect x="55.8" y="-73.7" width="28.4" height="5.2" rx="1.3" fill="#f72b25"/><rect x="55.8" y="-64.6" width="28.4" height="5.2" rx="1.3" fill="#006b8e"/><rect x="55.8" y="-55.5" width="17.0" height="5.2" rx="1.3" fill="#050535"/>
+</g>
 <text x="600" y="168" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="600" font-size="78" letter-spacing="3" fill="#eeede7">OSTIA APPS</text>
 </svg>
  <div class="band intro">
   <div class="wrap">
-   <p class="lede">Three carefully made apps for iPhone, iPad and Mac. Fasti keeps your work schedule on your calendar. Inlecta is a calm place to read the websites you follow. Audienda plays the podcasts you love.</p>
+   <p class="lede">Four carefully made apps for iPhone and iPad, three of them for Mac too. Fasti keeps your work schedule on your calendar. Inlecta is a calm place to read the websites you follow. Audienda plays the podcasts you love. Rotulus turns paper into PDFs, already named.</p>
    <div class="apps">
     <a class="chip" href="#fasti"><img src="fasti.png" alt="">Fasti<small>Shift planner</small></a>
     <a class="chip" href="#inlecta"><img src="inlecta.png" alt="">Inlecta<small>RSS reader</small></a>
     <a class="chip" href="#audienda"><img src="audienda.png" alt="">Audienda<small>Podcast app</small></a>
+    <a class="chip" href="#rotulus"><img src="rotulus.png" alt="">Rotulus<small>Document scanner</small></a>
    </div>
   </div>
  </div>
@@ -279,19 +288,20 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
  <div class="wrap">
   <div class="device">
    <div class="phone"><div class="island"></div>
-    <div class="screen shot"><img src="audienda-screen.png" alt="Audienda on iPhone, with demo podcasts: the episode that’s playing, five more in Up Next, and the player above a bar with the queue, Inbox, Library, Search and Settings"></div>
+    <div class="screen shot"><img src="audienda-screen.png" alt="Audienda on iPhone, with demo podcasts: five episodes in Up Next, growing upward from the one that’s playing, above a bar with the queue, Inbox, Library, Search and Settings"></div>
    </div>
   </div>
   <div>
    <div class="head"><img src="audienda.png" alt="Audienda app icon"><div><h2>Audienda</h2><span class="kicker">Podcast app · iPhone, iPad and Mac</span></div></div>
    <p class="tag">Podcasts, told from bottom to top: what’s playing, what’s next, and every control within reach of your thumb.</p>
    <ul class="feat">
-    <li><span><b>Inbox and Up Next.</b> New episodes arrive in the Inbox. Swipe one way to line it up, the other to clear it, and drag Up Next into the order you like.</span></li>
+    <li><span><b>Inbox and Up Next.</b> New episodes arrive in the Inbox. Swipe one way to line it up, the other to clear it, and drag Up Next into the order you like. Both grow upward, so what’s first is nearest your thumb.</span></li>
     <li><span><b>Made for voices.</b> Trim Silence shortens the pauses, Voice Clarity brings speech forward, and Volume Boost lifts quiet podcasts.</span></li>
     <li><span><b>Each podcast its own way.</b> Skip its intro and outro, and choose its speed and sound, where new episodes go, and whether it notifies you.</span></li>
     <li><span><b>Read along and share.</b> Follow the transcript, from the podcast or made on your device, and share a clip of the part worth hearing.</span></li>
+    <li><span><b>In the car, too.</b> Up Next, your Inbox and your podcasts are in CarPlay, with the episode that’s playing.</span></li>
     <li><span><b>Private by design.</b> No account, analytics or tracking. Your podcasts, queue and place sync through your own iCloud account.</span></li>
-    <li><span><b>Your look.</b> Twelve themes, app icons to match, and widgets for the Home Screen and Lock Screen.</span></li>
+    <li><span><b>Your look.</b> Twelve light and dark themes, plus Vitrum in Apple’s glass, app icons to match, and widgets for the Home Screen, Lock Screen and desktop.</span></li>
    </ul>
    <div class="row"><a class="btn ghost" href="audienda/privacy/">Privacy policy</a></div>
    <p class="note">Audienda is in private beta on TestFlight.</p>
@@ -299,10 +309,37 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
  </div>
 </section>
 
+<section class="band app rotulus flip" id="rotulus">
+ <div class="wrap">
+  <div class="device">
+   <div class="phone"><div class="island"></div>
+    <div class="screen shot"><img src="rotulus-screen.png" alt="Rotulus on iPhone, with made-up scans: a list of PDFs named by date, type and sender, the newest at the bottom, above search and a bar with a large plus button for scanning"></div>
+   </div>
+  </div>
+  <div>
+   <div class="head"><img src="rotulus.png" alt="Rotulus app icon"><div><h2>Rotulus</h2><span class="kicker">Document scanner · iPhone and iPad</span></div></div>
+   <p class="tag">Scan it, check the name, save it. Rotulus turns paper into searchable PDFs and names them, so you can find them again.</p>
+   <ul class="feat">
+    <li><span><b>Names that make sense.</b> Rotulus reads the date and the store and suggests “20261218 Receipt · Birch Books”. Correct a name and it remembers.</span></li>
+    <li><span><b>Presets for your papers.</b> Receipts, medical papers and invoices are ready to use. Add your own, built from parts such as date, type, vendor and amount.</span></li>
+    <li><span><b>Made for a stack.</b> Scan next goes straight back to the camera, or scan it all at once and split it into separate PDFs.</span></li>
+    <li><span><b>Saved where you want.</b> Each preset can copy to its own folder in iCloud Drive or another service in Files, or open Mail or Messages with the PDF attached.</span></li>
+    <li><span><b>Private by design.</b> Text is read on your device. No account, ads or tracking.</span></li>
+    <li><span><b>Your look.</b> Twelve light and dark themes, plus Vitrum in Apple’s glass, and app icons to match.</span></li>
+   </ul>
+   <div class="price">
+    <div><strong>Free</strong><span>Every feature, on iPhone and iPad</span></div>
+   </div>
+   <div class="row"><a class="btn ghost" href="rotulus/privacy/">Privacy policy</a></div>
+   <p class="note">Rotulus is in private beta on TestFlight.</p>
+  </div>
+ </div>
+</section>
+
 <section class="band themes" id="themes">
  <div class="wrap">
-  <h2>One set of themes, three apps</h2>
-  <p class="lede">Fasti, Inlecta and Audienda share their themes, so the apps on your Home Screen can match. Each theme brings its own colours, light or dark, and its own app icon.</p>
+  <h2>One set of themes, four apps</h2>
+  <p class="lede">Fasti, Inlecta, Audienda and Rotulus share their themes, so the apps on your Home Screen can match. Each theme brings its own colours, light or dark, and its own app icon. The newest is Vitrum, Latin for glass: it’s drawn in Apple’s own glass on iOS 26 and macOS 26 or later.</p>
   <div class="tgrid" id="tgrid"></div>
  </div>
 </section>
@@ -313,11 +350,11 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
    <h2>Why Ostia</h2>
   </div>
   <div>
-   <p>Ostia was ancient Rome’s harbour, the way into the city. Its name comes from the Latin <i>ostium</i>, meaning “entrance”. The apps take Latin names too: the <i>fasti</i> were Rome’s calendars, Inlecta is for what’s still unread, and <i>audienda</i> are things to be heard.</p>
+   <p>Ostia was ancient Rome’s harbour, the way into the city. Its name comes from the Latin <i>ostium</i>, meaning “entrance”. The apps take Latin names too: the <i>fasti</i> were Rome’s calendars, Inlecta is for what’s still unread, <i>audienda</i> are things to be heard, and a <i>rotulus</i> was a roll of records.</p>
    <p>Ostia Apps is one developer making a few useful things well, for people who care how their tools look and feel.</p>
    <dl class="facts" style="margin-top:28px">
     <div><dt>Made in</dt><dd>Las Vegas</dd></div>
-    <div><dt>Platforms</dt><dd>iPhone, iPad and Mac</dd></div>
+    <div><dt>Platforms</dt><dd>iPhone, iPad and Mac (Rotulus: iPhone and iPad)</dd></div>
     <div><dt>Pricing</dt><dd>Free to start, with one-time purchase options</dd></div>
    </dl>
   </div>
@@ -326,16 +363,16 @@ footer a{color:#fff;text-decoration:none;padding:10px 0}
 
 <footer class="band" style="padding-block:28px">
  <div class="wrap">
-  <span>© 2026 Ostia Apps · Designed by Ronnie in Las Vegas</span>
-  <span class="row"><a href="#fasti">Fasti</a><a href="#inlecta">Inlecta</a><a href="#audienda">Audienda</a><a href="#about">About</a><a href="fasti/privacy/">Fasti privacy</a><a href="inlecta/privacy/">Inlecta privacy</a><a href="audienda/privacy/">Audienda privacy</a><a href="mailto:support@ostiaapps.com">support@ostiaapps.com</a><a rel="me" href="https://mastodon.social/@OstiaApps">Mastodon</a></span>
+  <span>© 2026–2027 Ostia Apps · Designed by Ronnie in Las Vegas</span>
+  <span class="row"><a href="#fasti">Fasti</a><a href="#inlecta">Inlecta</a><a href="#audienda">Audienda</a><a href="#rotulus">Rotulus</a><a href="#about">About</a><a href="fasti/privacy/">Fasti privacy</a><a href="inlecta/privacy/">Inlecta privacy</a><a href="audienda/privacy/">Audienda privacy</a><a href="rotulus/privacy/">Rotulus privacy</a><a href="mailto:support@ostiaapps.com">support@ostiaapps.com</a><a rel="me" href="https://mastodon.social/@OstiaApps">Mastodon</a></span>
  </div>
 </footer>
 
 <script>
 {
- const themes=['Candyfloss','Lighthaus','Cinnabar Grotto','Wax Seal'];
+ const themes=['Vitrum','Candyfloss','Lighthaus','Cinnabar Grotto','Wax Seal'];
  const file=n=>n.toLowerCase().replace(/ /g,'');
- document.getElementById('tgrid').innerHTML=themes.map(n=>`<div class="t"><div class="pair"><img src="fasti-${file(n)}.png" alt="Fasti icon in ${n}"><img src="inlecta-${file(n)}.png" alt="Inlecta icon in ${n}"><img src="audienda-${file(n)}.png" alt="Audienda icon in ${n}"></div><b>${n}</b></div>`).join('')+
+ document.getElementById('tgrid').innerHTML=themes.map(n=>`<div class="t"><div class="pair"><img src="fasti-${file(n)}.png" alt="Fasti icon in ${n}"><img src="inlecta-${file(n)}.png" alt="Inlecta icon in ${n}"><img src="audienda-${file(n)}.png" alt="Audienda icon in ${n}"><img src="rotulus-${file(n)}.png" alt="Rotulus icon in ${n}"></div><b>${n}</b></div>`).join('')+
   `<div class="t"><div class="pair"><img src="fasti-sixcolors.png" alt="Fasti icon in Six Colors"><img src="inlecta-retro.png" alt="Inlecta icon in Retro"></div><b>Six Colors and Retro</b></div>`;
 }
 </script>
